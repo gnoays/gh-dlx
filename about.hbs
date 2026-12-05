@@ -1,0 +1,11 @@
+Licenses of gh dlx and the crates built into it
+{{#each licenses}}
+
+================================================================================
+{{name}} ({{id}}) applies to:
+{{#each used_by}}
+  - {{crate.name}} {{crate.version}}{{#if crate.repository}} ({{crate.repository}}){{/if}}
+{{/each}}
+
+{{{text}}}
+{{/each}}

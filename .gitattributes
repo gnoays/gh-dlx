@@ -1,0 +1,2 @@
+# A cargo-about template, not code: keep it out of the language stats
+about.hbs linguist-detectable=false

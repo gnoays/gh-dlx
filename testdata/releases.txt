@@ -1,0 +1,821 @@
+# Asset names of real releases (gh api repos/OWNER/REPO/releases/latest), and the expected pick per host.
+# '== OWNER/REPO TAG' starts a release; '> HOST EXPECTED' is an expectation ('-' none, '?a|b' ambiguous).
+
+== BurntSushi/ripgrep 16.0.0
+> linux-x64 ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 ripgrep-16.0.0-x86_64-apple-darwin.tar.gz
+> mac-arm64 ripgrep-16.0.0-aarch64-apple-darwin.tar.gz
+> win-x64 ripgrep-16.0.0-x86_64-pc-windows-msvc.zip
+> win-arm64 ripgrep-16.0.0-aarch64-pc-windows-msvc.zip
+ripgrep-16.0.0-aarch64-apple-darwin.tar.gz
+ripgrep-16.0.0-aarch64-apple-darwin.tar.gz.sha256
+ripgrep-16.0.0-aarch64-pc-windows-msvc.zip
+ripgrep-16.0.0-aarch64-pc-windows-msvc.zip.sha256
+ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz
+ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz.sha256
+ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz
+ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz.sha256
+ripgrep-16.0.0-armv7-unknown-linux-gnueabihf.tar.gz
+ripgrep-16.0.0-armv7-unknown-linux-gnueabihf.tar.gz.sha256
+ripgrep-16.0.0-armv7-unknown-linux-musleabi.tar.gz
+ripgrep-16.0.0-armv7-unknown-linux-musleabi.tar.gz.sha256
+ripgrep-16.0.0-armv7-unknown-linux-musleabihf.tar.gz
+ripgrep-16.0.0-armv7-unknown-linux-musleabihf.tar.gz.sha256
+ripgrep-16.0.0-i686-pc-windows-msvc.zip
+ripgrep-16.0.0-i686-pc-windows-msvc.zip.sha256
+ripgrep-16.0.0-i686-unknown-linux-gnu.tar.gz
+ripgrep-16.0.0-i686-unknown-linux-gnu.tar.gz.sha256
+ripgrep-16.0.0-riscv64gc-unknown-linux-gnu.tar.gz
+ripgrep-16.0.0-riscv64gc-unknown-linux-gnu.tar.gz.sha256
+ripgrep-16.0.0-s390x-unknown-linux-gnu.tar.gz
+ripgrep-16.0.0-s390x-unknown-linux-gnu.tar.gz.sha256
+ripgrep-16.0.0-x86_64-apple-darwin.tar.gz
+ripgrep-16.0.0-x86_64-apple-darwin.tar.gz.sha256
+ripgrep-16.0.0-x86_64-pc-windows-gnu.zip
+ripgrep-16.0.0-x86_64-pc-windows-gnu.zip.sha256
+ripgrep-16.0.0-x86_64-pc-windows-msvc.zip
+ripgrep-16.0.0-x86_64-pc-windows-msvc.zip.sha256
+ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz
+ripgrep-16.0.0-x86_64-unknown-linux-gnu.tar.gz.sha256
+ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz.sha256
+ripgrep_16.0.0-1_amd64.deb
+ripgrep_16.0.0-1_amd64.deb.sha256
+
+== FiloSottile/age v1.4.0
+> linux-x64 age-v1.4.0-linux-amd64.tar.gz
+> linux-arm64 age-v1.4.0-linux-arm64.tar.gz
+> musl-x64 age-v1.4.0-linux-amd64.tar.gz
+> musl-arm64 age-v1.4.0-linux-arm64.tar.gz
+> mac-x64 age-v1.4.0-darwin-amd64.tar.gz
+> mac-arm64 age-v1.4.0-darwin-arm64.tar.gz
+> win-x64 age-v1.4.0-windows-amd64.zip
+> win-arm64 age-v1.4.0-windows-arm64.zip
+age-v1.4.0-darwin-amd64.tar.gz
+age-v1.4.0-darwin-amd64.tar.gz.proof
+age-v1.4.0-darwin-arm64.tar.gz
+age-v1.4.0-darwin-arm64.tar.gz.proof
+age-v1.4.0-freebsd-amd64.tar.gz
+age-v1.4.0-freebsd-amd64.tar.gz.proof
+age-v1.4.0-linux-amd64.tar.gz
+age-v1.4.0-linux-amd64.tar.gz.proof
+age-v1.4.0-linux-arm.tar.gz
+age-v1.4.0-linux-arm.tar.gz.proof
+age-v1.4.0-linux-arm64.tar.gz
+age-v1.4.0-linux-arm64.tar.gz.proof
+age-v1.4.0-source.tar.gz
+age-v1.4.0-source.tar.gz.proof
+age-v1.4.0-windows-amd64.zip
+age-v1.4.0-windows-amd64.zip.proof
+age-v1.4.0-windows-arm64.zip
+age-v1.4.0-windows-arm64.zip.proof
+
+== ajeetdsouza/zoxide v0.11.0
+> linux-x64 zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 zoxide-0.11.0-x86_64-apple-darwin.tar.gz
+> mac-arm64 zoxide-0.11.0-aarch64-apple-darwin.tar.gz
+> win-x64 zoxide-0.11.0-x86_64-pc-windows-msvc.zip
+> win-arm64 zoxide-0.11.0-aarch64-pc-windows-msvc.zip
+zoxide-0.11.0-aarch64-apple-darwin.tar.gz
+zoxide-0.11.0-aarch64-linux-android.tar.gz
+zoxide-0.11.0-aarch64-pc-windows-msvc.zip
+zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz
+zoxide-0.11.0-arm-unknown-linux-musleabihf.tar.gz
+zoxide-0.11.0-armv7-linux-androideabi.tar.gz
+zoxide-0.11.0-armv7-unknown-linux-musleabihf.tar.gz
+zoxide-0.11.0-i686-unknown-linux-musl.tar.gz
+zoxide-0.11.0-riscv64gc-unknown-linux-musl.tar.gz
+zoxide-0.11.0-x86_64-apple-darwin.tar.gz
+zoxide-0.11.0-x86_64-pc-windows-msvc.zip
+zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz
+zoxide_0.11.0-1_amd64.deb
+zoxide_0.11.0-1_arm64.deb
+zoxide_0.11.0-1_armhf.deb
+zoxide_0.11.0-1_i386.deb
+zoxide_0.11.0-1_riscv64.deb
+
+== astral-sh/ruff 0.17.6
+> linux-x64 ruff-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 ruff-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 ruff-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 ruff-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 ruff-x86_64-apple-darwin.tar.gz
+> mac-arm64 ruff-aarch64-apple-darwin.tar.gz
+> win-x64 ruff-x86_64-pc-windows-msvc.zip
+> win-arm64 ruff-aarch64-pc-windows-msvc.zip
+dist-manifest.json
+ruff-aarch64-apple-darwin.tar.gz
+ruff-aarch64-apple-darwin.tar.gz.sha256
+ruff-aarch64-pc-windows-msvc.zip
+ruff-aarch64-pc-windows-msvc.zip.sha256
+ruff-aarch64-unknown-linux-gnu.tar.gz
+ruff-aarch64-unknown-linux-gnu.tar.gz.sha256
+ruff-aarch64-unknown-linux-musl.tar.gz
+ruff-aarch64-unknown-linux-musl.tar.gz.sha256
+ruff-arm-unknown-linux-musleabihf.tar.gz
+ruff-arm-unknown-linux-musleabihf.tar.gz.sha256
+ruff-armv7-unknown-linux-gnueabihf.tar.gz
+ruff-armv7-unknown-linux-gnueabihf.tar.gz.sha256
+ruff-armv7-unknown-linux-musleabihf.tar.gz
+ruff-armv7-unknown-linux-musleabihf.tar.gz.sha256
+ruff-i686-pc-windows-msvc.zip
+ruff-i686-pc-windows-msvc.zip.sha256
+ruff-i686-unknown-linux-gnu.tar.gz
+ruff-i686-unknown-linux-gnu.tar.gz.sha256
+ruff-i686-unknown-linux-musl.tar.gz
+ruff-i686-unknown-linux-musl.tar.gz.sha256
+ruff-installer.ps1
+ruff-installer.sh
+ruff-powerpc64le-unknown-linux-gnu.tar.gz
+ruff-powerpc64le-unknown-linux-gnu.tar.gz.sha256
+ruff-riscv64gc-unknown-linux-gnu.tar.gz
+ruff-riscv64gc-unknown-linux-gnu.tar.gz.sha256
+ruff-s390x-unknown-linux-gnu.tar.gz
+ruff-s390x-unknown-linux-gnu.tar.gz.sha256
+ruff-x86_64-apple-darwin.tar.gz
+ruff-x86_64-apple-darwin.tar.gz.sha256
+ruff-x86_64-pc-windows-msvc.zip
+ruff-x86_64-pc-windows-msvc.zip.sha256
+ruff-x86_64-unknown-linux-gnu.tar.gz
+ruff-x86_64-unknown-linux-gnu.tar.gz.sha256
+ruff-x86_64-unknown-linux-musl.tar.gz
+ruff-x86_64-unknown-linux-musl.tar.gz.sha256
+sha256.sum
+source.tar.gz
+source.tar.gz.sha256
+
+== astral-sh/uv 0.13.13
+> linux-x64 uv-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 uv-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 uv-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 uv-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 uv-x86_64-apple-darwin.tar.gz
+> mac-arm64 uv-aarch64-apple-darwin.tar.gz
+> win-x64 uv-x86_64-pc-windows-msvc.zip
+> win-arm64 uv-aarch64-pc-windows-msvc.zip
+dist-manifest.json
+sha256.sum
+source.tar.gz
+source.tar.gz.sha256
+uv-aarch64-apple-darwin.tar.gz
+uv-aarch64-apple-darwin.tar.gz.sha256
+uv-aarch64-pc-windows-msvc.zip
+uv-aarch64-pc-windows-msvc.zip.sha256
+uv-aarch64-unknown-linux-gnu.tar.gz
+uv-aarch64-unknown-linux-gnu.tar.gz.sha256
+uv-aarch64-unknown-linux-musl.tar.gz
+uv-aarch64-unknown-linux-musl.tar.gz.sha256
+uv-arm-unknown-linux-musleabihf.tar.gz
+uv-arm-unknown-linux-musleabihf.tar.gz.sha256
+uv-armv7-unknown-linux-gnueabihf.tar.gz
+uv-armv7-unknown-linux-gnueabihf.tar.gz.sha256
+uv-armv7-unknown-linux-musleabihf.tar.gz
+uv-armv7-unknown-linux-musleabihf.tar.gz.sha256
+uv-i686-pc-windows-msvc.zip
+uv-i686-pc-windows-msvc.zip.sha256
+uv-i686-unknown-linux-gnu.tar.gz
+uv-i686-unknown-linux-gnu.tar.gz.sha256
+uv-i686-unknown-linux-musl.tar.gz
+uv-i686-unknown-linux-musl.tar.gz.sha256
+uv-installer.ps1
+uv-installer.sh
+uv-powerpc64le-unknown-linux-gnu.tar.gz
+uv-powerpc64le-unknown-linux-gnu.tar.gz.sha256
+uv-riscv64gc-unknown-linux-gnu.tar.gz
+uv-riscv64gc-unknown-linux-gnu.tar.gz.sha256
+uv-riscv64gc-unknown-linux-musl.tar.gz
+uv-riscv64gc-unknown-linux-musl.tar.gz.sha256
+uv-s390x-unknown-linux-gnu.tar.gz
+uv-s390x-unknown-linux-gnu.tar.gz.sha256
+uv-x86_64-apple-darwin.tar.gz
+uv-x86_64-apple-darwin.tar.gz.sha256
+uv-x86_64-pc-windows-msvc.zip
+uv-x86_64-pc-windows-msvc.zip.sha256
+uv-x86_64-unknown-linux-gnu.tar.gz
+uv-x86_64-unknown-linux-gnu.tar.gz.sha256
+uv-x86_64-unknown-linux-musl.tar.gz
+uv-x86_64-unknown-linux-musl.tar.gz.sha256
+
+== cli/cli v2.106.1
+> linux-x64 gh_2.106.1_linux_amd64.tar.gz
+> linux-arm64 gh_2.106.1_linux_arm64.tar.gz
+> musl-x64 gh_2.106.1_linux_amd64.tar.gz
+> musl-arm64 gh_2.106.1_linux_arm64.tar.gz
+> mac-x64 gh_2.106.1_macOS_amd64.zip
+> mac-arm64 gh_2.106.1_macOS_arm64.zip
+> win-x64 gh_2.106.1_windows_amd64.zip
+> win-arm64 gh_2.106.1_windows_arm64.zip
+gh_2.106.1_checksums.txt
+gh_2.106.1_linux_386.deb
+gh_2.106.1_linux_386.rpm
+gh_2.106.1_linux_386.tar.gz
+gh_2.106.1_linux_amd64.deb
+gh_2.106.1_linux_amd64.rpm
+gh_2.106.1_linux_amd64.tar.gz
+gh_2.106.1_linux_arm64.deb
+gh_2.106.1_linux_arm64.rpm
+gh_2.106.1_linux_arm64.tar.gz
+gh_2.106.1_linux_armv6.deb
+gh_2.106.1_linux_armv6.rpm
+gh_2.106.1_linux_armv6.tar.gz
+gh_2.106.1_macOS_amd64.zip
+gh_2.106.1_macOS_arm64.zip
+gh_2.106.1_macOS_universal.pkg
+gh_2.106.1_windows_386.msi
+gh_2.106.1_windows_386.zip
+gh_2.106.1_windows_amd64.msi
+gh_2.106.1_windows_amd64.zip
+gh_2.106.1_windows_arm64.msi
+gh_2.106.1_windows_arm64.zip
+
+== denoland/deno v2.9.8
+> linux-x64 deno-x86_64-unknown-linux-gnu.zip
+> linux-arm64 deno-aarch64-unknown-linux-gnu.zip
+> musl-x64 -
+> musl-arm64 -
+> mac-x64 deno-x86_64-apple-darwin.zip
+> mac-arm64 deno-aarch64-apple-darwin.zip
+> win-x64 deno-x86_64-pc-windows-msvc.zip
+> win-arm64 deno-aarch64-pc-windows-msvc.zip
+deno-aarch64-apple-darwin.from-2.9.7.bsdiff
+deno-aarch64-apple-darwin.from-2.9.7.bsdiff.sha256sum
+deno-aarch64-apple-darwin.sha256sum
+deno-aarch64-apple-darwin.zip
+deno-aarch64-apple-darwin.zip.sha256sum
+deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff
+deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum
+deno-aarch64-pc-windows-msvc.sha256sum
+deno-aarch64-pc-windows-msvc.zip
+deno-aarch64-pc-windows-msvc.zip.sha256sum
+deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff
+deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum
+deno-aarch64-unknown-linux-gnu.sha256sum
+deno-aarch64-unknown-linux-gnu.zip
+deno-aarch64-unknown-linux-gnu.zip.sha256sum
+deno-x86_64-apple-darwin.from-2.9.7.bsdiff
+deno-x86_64-apple-darwin.from-2.9.7.bsdiff.sha256sum
+deno-x86_64-apple-darwin.sha256sum
+deno-x86_64-apple-darwin.zip
+deno-x86_64-apple-darwin.zip.sha256sum
+deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff
+deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum
+deno-x86_64-pc-windows-msvc.sha256sum
+deno-x86_64-pc-windows-msvc.zip
+deno-x86_64-pc-windows-msvc.zip.sha256sum
+deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff
+deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum
+deno-x86_64-unknown-linux-gnu.sha256sum
+deno-x86_64-unknown-linux-gnu.zip
+deno-x86_64-unknown-linux-gnu.zip.sha256sum
+denort-aarch64-apple-darwin.zip
+denort-aarch64-apple-darwin.zip.sha256sum
+denort-aarch64-pc-windows-msvc.zip
+denort-aarch64-pc-windows-msvc.zip.sha256sum
+denort-aarch64-unknown-linux-gnu.zip
+denort-aarch64-unknown-linux-gnu.zip.sha256sum
+denort-x86_64-apple-darwin.zip
+denort-x86_64-apple-darwin.zip.sha256sum
+denort-x86_64-pc-windows-msvc.zip
+denort-x86_64-pc-windows-msvc.zip.sha256sum
+denort-x86_64-unknown-linux-gnu.zip
+denort-x86_64-unknown-linux-gnu.zip.sha256sum
+deno_src.tar.gz
+lib.deno.d.ts
+libdenort-aarch64-apple-darwin.zip
+libdenort-aarch64-apple-darwin.zip.sha256sum
+libdenort-aarch64-pc-windows-msvc.zip
+libdenort-aarch64-pc-windows-msvc.zip.sha256sum
+libdenort-aarch64-unknown-linux-gnu.zip
+libdenort-aarch64-unknown-linux-gnu.zip.sha256sum
+libdenort-x86_64-apple-darwin.zip
+libdenort-x86_64-apple-darwin.zip.sha256sum
+libdenort-x86_64-pc-windows-msvc.zip
+libdenort-x86_64-pc-windows-msvc.zip.sha256sum
+libdenort-x86_64-unknown-linux-gnu.zip
+libdenort-x86_64-unknown-linux-gnu.zip.sha256sum
+
+== derailed/k9s v0.51.0
+> linux-x64 k9s_Linux_amd64.tar.gz
+> linux-arm64 k9s_Linux_arm64.tar.gz
+> musl-x64 k9s_Linux_amd64.tar.gz
+> musl-arm64 k9s_Linux_arm64.tar.gz
+> mac-x64 k9s_Darwin_amd64.tar.gz
+> mac-arm64 k9s_Darwin_arm64.tar.gz
+> win-x64 k9s_Windows_amd64.zip
+> win-arm64 k9s_Windows_arm64.zip
+checksums.sha256
+k9s_Darwin_amd64.tar.gz
+k9s_Darwin_amd64.tar.gz.sbom.json
+k9s_Darwin_arm64.tar.gz
+k9s_Darwin_arm64.tar.gz.sbom.json
+k9s_Freebsd_amd64.tar.gz
+k9s_Freebsd_amd64.tar.gz.sbom.json
+k9s_Freebsd_arm64.tar.gz
+k9s_Freebsd_arm64.tar.gz.sbom.json
+k9s_linux_amd64.apk
+k9s_linux_amd64.deb
+k9s_linux_amd64.rpm
+k9s_Linux_amd64.tar.gz
+k9s_Linux_amd64.tar.gz.sbom.json
+k9s_linux_arm.apk
+k9s_linux_arm.deb
+k9s_linux_arm.rpm
+k9s_linux_arm64.apk
+k9s_linux_arm64.deb
+k9s_linux_arm64.rpm
+k9s_Linux_arm64.tar.gz
+k9s_Linux_arm64.tar.gz.sbom.json
+k9s_Linux_armv7.tar.gz
+k9s_Linux_armv7.tar.gz.sbom.json
+k9s_linux_ppc64le.apk
+k9s_linux_ppc64le.deb
+k9s_linux_ppc64le.rpm
+k9s_Linux_ppc64le.tar.gz
+k9s_Linux_ppc64le.tar.gz.sbom.json
+k9s_linux_s390x.apk
+k9s_linux_s390x.deb
+k9s_linux_s390x.rpm
+k9s_Linux_s390x.tar.gz
+k9s_Linux_s390x.tar.gz.sbom.json
+k9s_Windows_amd64.zip
+k9s_Windows_amd64.zip.sbom.json
+k9s_Windows_arm64.zip
+k9s_Windows_arm64.zip.sbom.json
+
+== eza-community/eza v0.23.5
+> linux-x64 eza_x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 eza_aarch64-unknown-linux-gnu.tar.gz
+> musl-x64 eza_x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 -
+> mac-x64 -
+> mac-arm64 -
+> win-x64 eza.exe_x86_64-pc-windows-gnu.zip
+> win-arm64 eza.exe_x86_64-pc-windows-gnu.zip
+completions-0.23.5.tar.gz
+eza.exe_x86_64-pc-windows-gnu.tar.gz
+eza.exe_x86_64-pc-windows-gnu.zip
+eza_aarch64-unknown-linux-gnu.tar.gz
+eza_aarch64-unknown-linux-gnu.zip
+eza_aarch64-unknown-linux-gnu_no_libgit.tar.gz
+eza_aarch64-unknown-linux-gnu_no_libgit.zip
+eza_arm-unknown-linux-gnueabihf.tar.gz
+eza_arm-unknown-linux-gnueabihf.zip
+eza_arm-unknown-linux-gnueabihf_no_libgit.tar.gz
+eza_arm-unknown-linux-gnueabihf_no_libgit.zip
+eza_x86_64-unknown-linux-gnu.tar.gz
+eza_x86_64-unknown-linux-gnu.zip
+eza_x86_64-unknown-linux-musl.tar.gz
+eza_x86_64-unknown-linux-musl.zip
+man-0.23.5.tar.gz
+
+== gohugoio/hugo v0.171.0
+> linux-x64 hugo_0.171.0_linux-amd64.tar.gz
+> linux-arm64 hugo_0.171.0_linux-arm64.tar.gz
+> musl-x64 hugo_0.171.0_linux-amd64.tar.gz
+> musl-arm64 hugo_0.171.0_linux-arm64.tar.gz
+> mac-x64 -
+> mac-arm64 -
+> win-x64 hugo_0.171.0_windows-amd64.zip
+> win-arm64 hugo_0.171.0_windows-arm64.zip
+hugo_0.171.0_checksums.txt
+hugo_0.171.0_darwin-universal.pkg
+hugo_0.171.0_dragonfly-amd64.tar.gz
+hugo_0.171.0_freebsd-amd64.tar.gz
+hugo_0.171.0_Linux-64bit.tar.gz
+hugo_0.171.0_linux-amd64.deb
+hugo_0.171.0_linux-amd64.tar.gz
+hugo_0.171.0_linux-arm.tar.gz
+hugo_0.171.0_linux-arm64.deb
+hugo_0.171.0_linux-arm64.tar.gz
+hugo_0.171.0_netbsd-amd64.tar.gz
+hugo_0.171.0_openbsd-amd64.tar.gz
+hugo_0.171.0_solaris-amd64.tar.gz
+hugo_0.171.0_windows-amd64.zip
+hugo_0.171.0_windows-arm64.zip
+hugo_extended_0.171.0_Linux-64bit.tar.gz
+hugo_extended_0.171.0_linux-amd64.deb
+hugo_extended_0.171.0_linux-amd64.tar.gz
+hugo_extended_0.171.0_linux-arm64.tar.gz
+hugo_extended_0.171.0_windows-amd64.zip
+hugo_withdeploy_0.171.0_darwin-universal.pkg
+hugo_withdeploy_0.171.0_linux-amd64.deb
+hugo_withdeploy_0.171.0_linux-amd64.tar.gz
+hugo_withdeploy_0.171.0_linux-arm64.deb
+hugo_withdeploy_0.171.0_linux-arm64.tar.gz
+hugo_withdeploy_0.171.0_windows-amd64.zip
+
+== goreleaser/goreleaser v2.20.4
+> linux-x64 goreleaser_Linux_x86_64.tar.gz
+> linux-arm64 goreleaser_Linux_arm64.tar.gz
+> musl-x64 goreleaser_Linux_x86_64.tar.gz
+> musl-arm64 goreleaser_Linux_arm64.tar.gz
+> mac-x64 goreleaser_Darwin_x86_64.tar.gz
+> mac-arm64 goreleaser_Darwin_arm64.tar.gz
+> win-x64 goreleaser_Windows_x86_64.zip
+> win-arm64 goreleaser_Windows_arm64.zip
+checksums.txt
+checksums.txt.sigstore.json
+goreleaser-2.20.4-1-aarch64.pkg.tar.zst
+goreleaser-2.20.4-1-armv7h.pkg.tar.zst
+goreleaser-2.20.4-1-i686.pkg.tar.zst
+goreleaser-2.20.4-1-x86_64.pkg.tar.zst
+goreleaser-2.20.4-1.aarch64.rpm
+goreleaser-2.20.4-1.armv7hl.rpm
+goreleaser-2.20.4-1.i386.rpm
+goreleaser-2.20.4-1.loongarch64.rpm
+goreleaser-2.20.4-1.ppc64.rpm
+goreleaser-2.20.4-1.riscv64.rpm
+goreleaser-2.20.4-1.x86_64.rpm
+goreleaser_2.20.4_aarch64.apk
+goreleaser_2.20.4_amd64.deb
+goreleaser_2.20.4_arm64.deb
+goreleaser_2.20.4_armhf.deb
+goreleaser_2.20.4_armv7.apk
+goreleaser_2.20.4_i386.deb
+goreleaser_2.20.4_linux_amd64.flatpak
+goreleaser_2.20.4_linux_arm64.flatpak
+goreleaser_2.20.4_loong64.deb
+goreleaser_2.20.4_loongarch64.apk
+goreleaser_2.20.4_ppc64.apk
+goreleaser_2.20.4_ppc64.deb
+goreleaser_2.20.4_riscv64.apk
+goreleaser_2.20.4_riscv64.deb
+goreleaser_2.20.4_x86.apk
+goreleaser_2.20.4_x86_64.apk
+goreleaser_Darwin_all.tar.gz
+goreleaser_Darwin_all.tar.gz.sbom.json
+goreleaser_Darwin_arm64.tar.gz
+goreleaser_Darwin_arm64.tar.gz.sbom.json
+goreleaser_Darwin_x86_64.tar.gz
+goreleaser_Darwin_x86_64.tar.gz.sbom.json
+goreleaser_Linux_arm64.tar.gz
+goreleaser_Linux_arm64.tar.gz.sbom.json
+goreleaser_Linux_armv7.tar.gz
+goreleaser_Linux_armv7.tar.gz.sbom.json
+goreleaser_Linux_i386.tar.gz
+goreleaser_Linux_i386.tar.gz.sbom.json
+goreleaser_Linux_loong64.tar.gz
+goreleaser_Linux_loong64.tar.gz.sbom.json
+goreleaser_Linux_ppc64.tar.gz
+goreleaser_Linux_ppc64.tar.gz.sbom.json
+goreleaser_Linux_riscv64.tar.gz
+goreleaser_Linux_riscv64.tar.gz.sbom.json
+goreleaser_Linux_x86_64.tar.gz
+goreleaser_Linux_x86_64.tar.gz.sbom.json
+goreleaser_Windows_arm64.zip
+goreleaser_Windows_arm64.zip.sbom.json
+goreleaser_Windows_i386.zip
+goreleaser_Windows_i386.zip.sbom.json
+goreleaser_Windows_x86_64.zip
+goreleaser_Windows_x86_64.zip.sbom.json
+
+== jesseduffield/lazygit v0.67.0
+> linux-x64 lazygit_0.67.0_linux_x86_64.tar.gz
+> linux-arm64 lazygit_0.67.0_linux_arm64.tar.gz
+> musl-x64 lazygit_0.67.0_linux_x86_64.tar.gz
+> musl-arm64 lazygit_0.67.0_linux_arm64.tar.gz
+> mac-x64 lazygit_0.67.0_darwin_x86_64.tar.gz
+> mac-arm64 lazygit_0.67.0_darwin_arm64.tar.gz
+> win-x64 lazygit_0.67.0_windows_x86_64.zip
+> win-arm64 lazygit_0.67.0_windows_arm64.zip
+checksums.txt
+lazygit_0.67.0_darwin_arm64.tar.gz
+lazygit_0.67.0_darwin_x86_64.tar.gz
+lazygit_0.67.0_freebsd_32-bit.tar.gz
+lazygit_0.67.0_freebsd_arm64.tar.gz
+lazygit_0.67.0_freebsd_armv6.tar.gz
+lazygit_0.67.0_freebsd_x86_64.tar.gz
+lazygit_0.67.0_linux_32-bit.tar.gz
+lazygit_0.67.0_linux_arm64.tar.gz
+lazygit_0.67.0_linux_armv6.tar.gz
+lazygit_0.67.0_linux_x86_64.tar.gz
+lazygit_0.67.0_windows_32-bit.zip
+lazygit_0.67.0_windows_arm64.zip
+lazygit_0.67.0_windows_x86_64.zip
+
+== jqlang/jq jq-1.8.2
+> linux-x64 jq-linux-amd64
+> linux-arm64 jq-linux-arm64
+> musl-x64 jq-linux-amd64
+> musl-arm64 jq-linux-arm64
+> mac-x64 jq-macos-amd64
+> mac-arm64 jq-macos-arm64
+> win-x64 jq-windows-amd64.exe
+> win-arm64 jq-windows-arm64.exe
+jq-1.8.2.tar.gz
+jq-1.8.2.zip
+jq-attestation.json
+jq-linux-amd64
+jq-linux-arm64
+jq-linux-armel
+jq-linux-armhf
+jq-linux-i386
+jq-linux-mips
+jq-linux-mips64
+jq-linux-mips64el
+jq-linux-mips64r6
+jq-linux-mips64r6el
+jq-linux-mipsel
+jq-linux-mipsr6
+jq-linux-mipsr6el
+jq-linux-powerpc
+jq-linux-ppc64el
+jq-linux-riscv64
+jq-linux-s390x
+jq-linux64
+jq-macos-amd64
+jq-macos-arm64
+jq-osx-amd64
+jq-win64.exe
+jq-windows-amd64.exe
+jq-windows-arm64.exe
+jq-windows-i386.exe
+sha256sum.txt
+
+== junegunn/fzf v0.75.0
+> linux-x64 fzf-0.75.0-linux_amd64.tar.gz
+> linux-arm64 fzf-0.75.0-linux_arm64.tar.gz
+> musl-x64 fzf-0.75.0-linux_amd64.tar.gz
+> musl-arm64 fzf-0.75.0-linux_arm64.tar.gz
+> mac-x64 fzf-0.75.0-darwin_amd64.tar.gz
+> mac-arm64 fzf-0.75.0-darwin_arm64.tar.gz
+> win-x64 fzf-0.75.0-windows_amd64.zip
+> win-arm64 fzf-0.75.0-windows_arm64.zip
+fzf-0.75.0-android_arm64.tar.gz
+fzf-0.75.0-darwin_amd64.tar.gz
+fzf-0.75.0-darwin_arm64.tar.gz
+fzf-0.75.0-freebsd_amd64.tar.gz
+fzf-0.75.0-linux_amd64.tar.gz
+fzf-0.75.0-linux_arm64.tar.gz
+fzf-0.75.0-linux_armv5.tar.gz
+fzf-0.75.0-linux_armv6.tar.gz
+fzf-0.75.0-linux_armv7.tar.gz
+fzf-0.75.0-linux_loong64.tar.gz
+fzf-0.75.0-linux_ppc64le.tar.gz
+fzf-0.75.0-linux_riscv64.tar.gz
+fzf-0.75.0-linux_s390x.tar.gz
+fzf-0.75.0-openbsd_amd64.tar.gz
+fzf-0.75.0-windows_amd64.msi
+fzf-0.75.0-windows_amd64.zip
+fzf-0.75.0-windows_arm64.msi
+fzf-0.75.0-windows_arm64.zip
+fzf_0.75.0_amd64.deb
+fzf_0.75.0_arm64.deb
+fzf_0.75.0_armv5.deb
+fzf_0.75.0_armv6.deb
+fzf_0.75.0_armv7.deb
+fzf_0.75.0_checksums.txt
+fzf_0.75.0_loong64.deb
+fzf_0.75.0_ppc64le.deb
+fzf_0.75.0_riscv64.deb
+fzf_0.75.0_s390x.deb
+
+== koalaman/shellcheck v0.12.0
+> linux-x64 shellcheck-v0.12.0.linux.x86_64.tar.gz
+> linux-arm64 shellcheck-v0.12.0.linux.aarch64.tar.gz
+> musl-x64 shellcheck-v0.12.0.linux.x86_64.tar.gz
+> musl-arm64 shellcheck-v0.12.0.linux.aarch64.tar.gz
+> mac-x64 shellcheck-v0.12.0.darwin.x86_64.tar.gz
+> mac-arm64 shellcheck-v0.12.0.darwin.aarch64.tar.gz
+> win-x64 -
+> win-arm64 -
+shellcheck-v0.12.0.darwin.aarch64.tar.gz
+shellcheck-v0.12.0.darwin.aarch64.tar.xz
+shellcheck-v0.12.0.darwin.x86_64.tar.gz
+shellcheck-v0.12.0.darwin.x86_64.tar.xz
+shellcheck-v0.12.0.linux.aarch64.tar.gz
+shellcheck-v0.12.0.linux.aarch64.tar.xz
+shellcheck-v0.12.0.linux.armv6hf.tar.gz
+shellcheck-v0.12.0.linux.armv6hf.tar.xz
+shellcheck-v0.12.0.linux.riscv64.tar.gz
+shellcheck-v0.12.0.linux.riscv64.tar.xz
+shellcheck-v0.12.0.linux.x86_64.tar.gz
+shellcheck-v0.12.0.linux.x86_64.tar.xz
+shellcheck-v0.12.0.zip
+
+== mikefarah/yq v4.54.3
+> linux-x64 yq_linux_amd64
+> linux-arm64 yq_linux_arm64
+> musl-x64 yq_linux_amd64
+> musl-arm64 yq_linux_arm64
+> mac-x64 yq_darwin_amd64
+> mac-arm64 yq_darwin_arm64
+> win-x64 yq_windows_amd64.exe
+> win-arm64 yq_windows_arm64.exe
+checksums
+checksums-bsd
+checksums-bsd.bundle
+checksums.bundle
+checksums_hashes_order
+extract-checksum.sh
+yq_darwin_amd64
+yq_darwin_amd64.tar.gz
+yq_darwin_arm64
+yq_darwin_arm64.tar.gz
+yq_freebsd_386
+yq_freebsd_386.tar.gz
+yq_freebsd_amd64
+yq_freebsd_amd64.tar.gz
+yq_freebsd_arm
+yq_freebsd_arm.tar.gz
+yq_linux_386
+yq_linux_386.tar.gz
+yq_linux_amd64
+yq_linux_amd64.tar.gz
+yq_linux_arm
+yq_linux_arm.tar.gz
+yq_linux_arm64
+yq_linux_arm64.tar.gz
+yq_linux_loong64
+yq_linux_loong64.tar.gz
+yq_linux_mips
+yq_linux_mips.tar.gz
+yq_linux_mips64
+yq_linux_mips64.tar.gz
+yq_linux_mips64le
+yq_linux_mips64le.tar.gz
+yq_linux_mipsle
+yq_linux_mipsle.tar.gz
+yq_linux_ppc64
+yq_linux_ppc64.tar.gz
+yq_linux_ppc64le
+yq_linux_ppc64le.tar.gz
+yq_linux_riscv64
+yq_linux_riscv64.tar.gz
+yq_linux_s390x
+yq_linux_s390x.tar.gz
+yq_man_page_only.tar.gz
+yq_netbsd_386
+yq_netbsd_386.tar.gz
+yq_netbsd_amd64
+yq_netbsd_amd64.tar.gz
+yq_netbsd_arm
+yq_netbsd_arm.tar.gz
+yq_openbsd_386
+yq_openbsd_386.tar.gz
+yq_openbsd_amd64
+yq_openbsd_amd64.tar.gz
+yq_windows_386.exe
+yq_windows_386.zip
+yq_windows_amd64.exe
+yq_windows_amd64.zip
+yq_windows_arm64.exe
+yq_windows_arm64.zip
+
+== oven-sh/bun bun-v1.4.5
+> linux-x64 bun-linux-x64-musl.zip
+> linux-arm64 bun-linux-aarch64-musl.zip
+> musl-x64 bun-linux-x64-musl.zip
+> musl-arm64 bun-linux-aarch64-musl.zip
+> mac-x64 bun-darwin-x64.zip
+> mac-arm64 bun-darwin-aarch64.zip
+> win-x64 bun-windows-x64.zip
+> win-arm64 bun-windows-aarch64.zip
+bun-darwin-aarch64-profile.zip
+bun-darwin-aarch64.zip
+bun-darwin-x64-baseline-profile.zip
+bun-darwin-x64-baseline.zip
+bun-darwin-x64-profile.zip
+bun-darwin-x64.zip
+bun-freebsd-aarch64-profile.zip
+bun-freebsd-aarch64.zip
+bun-freebsd-x64-baseline-profile.zip
+bun-freebsd-x64-baseline.zip
+bun-freebsd-x64-profile.zip
+bun-freebsd-x64.zip
+bun-linux-aarch64-android-profile.zip
+bun-linux-aarch64-android.zip
+bun-linux-aarch64-musl-profile.zip
+bun-linux-aarch64-musl.zip
+bun-linux-aarch64-profile.zip
+bun-linux-aarch64.zip
+bun-linux-x64-android-baseline-profile.zip
+bun-linux-x64-android-baseline.zip
+bun-linux-x64-android-profile.zip
+bun-linux-x64-android.zip
+bun-linux-x64-baseline-profile.zip
+bun-linux-x64-baseline.zip
+bun-linux-x64-musl-baseline-profile.zip
+bun-linux-x64-musl-baseline.zip
+bun-linux-x64-musl-profile.zip
+bun-linux-x64-musl.zip
+bun-linux-x64-profile.zip
+bun-linux-x64.zip
+bun-windows-aarch64-profile.zip
+bun-windows-aarch64.zip
+bun-windows-x64-baseline-profile.zip
+bun-windows-x64-baseline.zip
+bun-windows-x64-profile.zip
+bun-windows-x64.zip
+SHASUMS256.txt
+SHASUMS256.txt.asc
+
+== sharkdp/bat v0.27.0
+> linux-x64 bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 bat-v0.27.0-x86_64-apple-darwin.tar.gz
+> mac-arm64 bat-v0.27.0-aarch64-apple-darwin.tar.gz
+> win-x64 bat-v0.27.0-x86_64-pc-windows-msvc.zip
+> win-arm64 bat-v0.27.0-aarch64-pc-windows-msvc.zip
+bat-musl_0.27.0_musl-linux-amd64.deb
+bat-musl_0.27.0_musl-linux-arm64.deb
+bat-musl_0.27.0_musl-linux-armhf.deb
+bat-musl_0.27.0_musl-linux-i686.deb
+bat-v0.27.0-aarch64-apple-darwin.tar.gz
+bat-v0.27.0-aarch64-pc-windows-msvc.zip
+bat-v0.27.0-aarch64-unknown-linux-gnu.tar.gz
+bat-v0.27.0-aarch64-unknown-linux-musl.tar.gz
+bat-v0.27.0-arm-unknown-linux-gnueabihf.tar.gz
+bat-v0.27.0-arm-unknown-linux-musleabihf.tar.gz
+bat-v0.27.0-i686-pc-windows-msvc.zip
+bat-v0.27.0-i686-unknown-linux-gnu.tar.gz
+bat-v0.27.0-i686-unknown-linux-musl.tar.gz
+bat-v0.27.0-x86_64-apple-darwin.tar.gz
+bat-v0.27.0-x86_64-pc-windows-msvc.zip
+bat-v0.27.0-x86_64-unknown-linux-gnu.tar.gz
+bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz
+bat_0.27.0_amd64.deb
+bat_0.27.0_arm64.deb
+bat_0.27.0_armhf.deb
+bat_0.27.0_i386.deb
+
+== sharkdp/fd v10.5.2
+> linux-x64 fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 fd-v10.5.2-x86_64-apple-darwin.tar.gz
+> mac-arm64 fd-v10.5.2-aarch64-apple-darwin.tar.gz
+> win-x64 fd-v10.5.2-x86_64-pc-windows-msvc.zip
+> win-arm64 fd-v10.5.2-aarch64-pc-windows-msvc.zip
+fd-musl_10.5.2_amd64.deb
+fd-musl_10.5.2_arm64.deb
+fd-musl_10.5.2_armhf.deb
+fd-musl_10.5.2_i686.deb
+fd-v10.5.2-aarch64-apple-darwin.tar.gz
+fd-v10.5.2-aarch64-pc-windows-gnullvm.zip
+fd-v10.5.2-aarch64-pc-windows-msvc.zip
+fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz
+fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz
+fd-v10.5.2-arm-unknown-linux-gnueabihf.tar.gz
+fd-v10.5.2-arm-unknown-linux-musleabihf.tar.gz
+fd-v10.5.2-i686-pc-windows-msvc.zip
+fd-v10.5.2-i686-unknown-linux-gnu.tar.gz
+fd-v10.5.2-i686-unknown-linux-musl.tar.gz
+fd-v10.5.2-x86_64-apple-darwin.tar.gz
+fd-v10.5.2-x86_64-pc-windows-gnu.zip
+fd-v10.5.2-x86_64-pc-windows-msvc.zip
+fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz
+fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz
+fd_10.5.2_amd64.deb
+fd_10.5.2_arm64.deb
+fd_10.5.2_armhf.deb
+fd_10.5.2_i686.deb
+
+== starship/starship v1.27.0
+> linux-x64 starship-x86_64-unknown-linux-musl.tar.gz
+> linux-arm64 starship-aarch64-unknown-linux-musl.tar.gz
+> musl-x64 starship-x86_64-unknown-linux-musl.tar.gz
+> musl-arm64 starship-aarch64-unknown-linux-musl.tar.gz
+> mac-x64 starship-x86_64-apple-darwin.tar.gz
+> mac-arm64 starship-aarch64-apple-darwin.tar.gz
+> win-x64 starship-x86_64-pc-windows-msvc.zip
+> win-arm64 starship-aarch64-pc-windows-msvc.zip
+starship-aarch64-apple-darwin.tar.gz
+starship-aarch64-apple-darwin.tar.gz.sha256
+starship-aarch64-pc-windows-msvc.msi
+starship-aarch64-pc-windows-msvc.msi.sha256
+starship-aarch64-pc-windows-msvc.zip
+starship-aarch64-pc-windows-msvc.zip.sha256
+starship-aarch64-unknown-linux-musl.tar.gz
+starship-aarch64-unknown-linux-musl.tar.gz.sha256
+starship-arm-unknown-linux-musleabihf.tar.gz
+starship-arm-unknown-linux-musleabihf.tar.gz.sha256
+starship-i686-pc-windows-msvc.msi
+starship-i686-pc-windows-msvc.msi.sha256
+starship-i686-pc-windows-msvc.zip
+starship-i686-pc-windows-msvc.zip.sha256
+starship-i686-unknown-linux-musl.tar.gz
+starship-i686-unknown-linux-musl.tar.gz.sha256
+starship-riscv64gc-unknown-linux-musl.tar.gz
+starship-riscv64gc-unknown-linux-musl.tar.gz.sha256
+starship-x86_64-apple-darwin.tar.gz
+starship-x86_64-apple-darwin.tar.gz.sha256
+starship-x86_64-pc-windows-msvc.msi
+starship-x86_64-pc-windows-msvc.msi.sha256
+starship-x86_64-pc-windows-msvc.zip
+starship-x86_64-pc-windows-msvc.zip.sha256
+starship-x86_64-unknown-freebsd.tar.gz
+starship-x86_64-unknown-freebsd.tar.gz.sha256
+starship-x86_64-unknown-linux-gnu.tar.gz
+starship-x86_64-unknown-linux-gnu.tar.gz.sha256
+starship-x86_64-unknown-linux-musl.tar.gz
+starship-x86_64-unknown-linux-musl.tar.gz.sha256

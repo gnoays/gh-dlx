@@ -1,0 +1,25 @@
+[package]
+name = "gh-dlx"
+version = "0.1.0"
+edition = "2024"
+description = "A gh extension that fetches, verifies, caches and runs GitHub release binaries"
+license = "MIT"
+repository = "https://github.com/gnoays/gh-dlx"
+publish = false
+
+[dependencies]
+lexopt = "0.3.2"
+serde_json = "1.0.154"
+sha2 = "0.11.3"
+flate2 = "1.1"
+tar = { version = "0.4", default-features = false }
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
+lzma-rs = "0.3"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+[target."cfg(windows)".dependencies]
+windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_System_Diagnostics_ToolHelp", "Win32_Security"] }
